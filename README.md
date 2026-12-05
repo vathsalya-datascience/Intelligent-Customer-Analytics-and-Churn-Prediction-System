@@ -28,8 +28,8 @@ Technology| Purpose
 |CSV| Dataset and analytical results|
 
 ## 📂 Project Structure
-'''
-Intelligent-Customer-Analytics-and-Churn-Prediction/
+```
+Intelligent-Customer-Analytics-and-Churn-Prediction-System/
 │
 ├── notebook/
 │   └── churn prediction-2.ipynb
@@ -41,7 +41,7 @@ Intelligent-Customer-Analytics-and-Churn-Prediction/
 │   ├── model_comparison.csv
 │   └── retention_actions.csv
 │
-├── powerbi-dashboard/
+├── power-dashboards/
 │   └── Customer churn analytics.pbix
 │
 ├── dashboard-screenshot/
@@ -53,28 +53,43 @@ Intelligent-Customer-Analytics-and-Churn-Prediction/
 │   ├── 6.png
 │   └── 7.png
 │
+├── .gitignore
 └── README.md
-'''
+```
 
 ## 📊 Power BI Dashboard
 
-The project includes a Power BI dashboard consisting of seven report pages, presenting customer analytics, churn patterns, customer insights, and retention-related information.
+The project includes seven interactive dashboard report pages covering customer analytics, churn patterns, customer segmentation, and retention insights.
 
-## Dashboard Screenshots
+Dashboard Preview
 
-![Dashboard Page 1](./dashboard-screenshot/1.png)
+### Page 1 – Dashboard Overview
 
-![Dashboard Page 2](./dashboard-screenshot/2.png)
+![Dashboard 1](./dashboard-screenshot/1.png)
 
-![Dashboard Page 3](./dashboard-screenshot/3.png)
+### Page 2 – Customer Analytics
 
-![Dashboard Page 4](./dashboard-screenshot/4.png)
+![Dashboard 2](./dashboard-screenshot/2.png)
 
-![Dashboard Page 5](./dashboard-screenshot/5.png)
+### Page 3 – Churn Analysis
 
-![Dashboard Page 6](./dashboard-screenshot/6.png)
+![Dashboard 3](./dashboard-screenshot/3.png)
 
-![Dashboard Page 7](./dashboard-screenshot/7.png)
+### Page 4 – Customer Segmentation
+
+![Dashboard 4](./dashboard-screenshot/4.png)
+
+### Page 5 – Customer Insights
+
+![Dashboard 5](./dashboard-screenshot/5.png)
+
+### Page 6 – Churn Patterns
+
+![Dashboard 6](./dashboard-screenshot/6.png)
+
+### Page 7 – Retention Recommendations
+
+![Dashboard 7](./dashboard-screenshot/7.png)
 
 ## 🔍 Project Workflow
 
