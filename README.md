@@ -1,12 +1,12 @@
-Intelligent Customer Analytics and Churn Prediction System
+# Intelligent Customer Analytics and Churn Prediction System
 
-📌 Project Overview
+## 📌 Project Overview
 
 The Intelligent Customer Analytics and Churn Prediction System is a data science project designed to analyze customer behavior, identify churn patterns, and generate business insights that help organizations improve customer retention.
 
 The project uses Machine Learning, Python, and Power BI to understand customer churn and support data-driven business decisions.
 
-🎯 Project Objectives
+## 🎯 Project Objectives
 
 - Analyze customer behavior and identify churn patterns.
 - Perform Exploratory Data Analysis (EDA).
@@ -15,19 +15,20 @@ The project uses Machine Learning, Python, and Power BI to understand customer c
 - Visualize customer insights through an interactive Power BI dashboard.
 - Provide actionable customer retention recommendations.
 
-🛠️ Technologies Used
+## 🛠️ Technologies Used
 
 Technology| Purpose
-Python| Data analysis and model development
-Pandas & NumPy| Data preprocessing
-Matplotlib & Seaborn| Data visualization
-Scikit-learn| Machine Learning
-Jupyter Notebook| Development environment
-Power BI| Interactive dashboard development
-CSV| Dataset and analytical results
+|---|---|
+|Python| Data analysis and model development|
+|Pandas & NumPy| Data preprocessing|
+|Matplotlib & Seaborn| Data visualization|
+|Scikit-learn| Machine Learning|
+|Jupyter Notebook| Development environment|
+|Power BI| Interactive dashboard development|
+|CSV| Dataset and analytical results|
 
-📂 Project Structure
-
+## 📂 Project Structure
+'''
 Intelligent-Customer-Analytics-and-Churn-Prediction/
 │
 ├── notebook/
@@ -53,28 +54,29 @@ Intelligent-Customer-Analytics-and-Churn-Prediction/
 │   └── 7.png
 │
 └── README.md
+'''
 
-📊 Power BI Dashboard
+## 📊 Power BI Dashboard
 
 The project includes a Power BI dashboard consisting of seven report pages, presenting customer analytics, churn patterns, customer insights, and retention-related information.
 
-Dashboard Screenshots
+## Dashboard Screenshots
 
-"Dashboard Page 1" (dashboard-screenshot/1.png)
+![Dashboard Page 1](./dashboard-screenshot/1.png)
 
-"Dashboard Page 2" (dashboard-screenshot/2.png)
+![Dashboard Page 2](./dashboard-screenshot/2.png)
 
-"Dashboard Page 3" (dashboard-screenshot/3.png)
+![Dashboard Page 3](./dashboard-screenshot/3.png)
 
-"Dashboard Page 4" (dashboard-screenshot/4.png)
+![Dashboard Page 4](./dashboard-screenshot/4.png)
 
-"Dashboard Page 5" (dashboard-screenshot/5.png)
+![Dashboard Page 5](./dashboard-screenshot/5.png)
 
-"Dashboard Page 6" (dashboard-screenshot/6.png)
+![Dashboard Page 6](./dashboard-screenshot/6.png)
 
-"Dashboard Page 7" (dashboard-screenshot/7.png)
+![Dashboard Page 7](./dashboard-screenshot/7.png)
 
-🔍 Project Workflow
+## 🔍 Project Workflow
 
 1. Data Collection
 2. Data Cleaning and Preprocessing
@@ -85,7 +87,7 @@ Dashboard Screenshots
 7. Customer Insights and Retention Recommendations
 8. Power BI Dashboard Development
 
-💡 Business Applications
+## 💡 Business Applications
 
 - Identifying customers who are likely to leave.
 - Understanding important churn patterns.
@@ -93,13 +95,13 @@ Dashboard Screenshots
 - Supporting targeted customer retention strategies.
 - Helping businesses make informed decisions.
 
-🚀 Future Enhancements
+## 🚀 Future Enhancements
 
 - Develop a Streamlit-based web application.
 - Integrate real-time customer churn predictions.
 - Improve predictive performance through additional model experimentation.
 
-👩‍💻 Author
+## 👩‍💻 Author
 
 Vatsalya M. V.
 
